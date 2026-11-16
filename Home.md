@@ -1,0 +1,2 @@
+Welcome to the IT-254-Group-Project wiki!
+We are working to make a product that uses a heartbeat monitor, and an AI model to help solve a problem. Some of the ideas we have pushed are that it can be used for a security stand point to detect if something is a human or animal and if it is approaching you or not. I have helped by wiring up the radar, and designing a stand to hold it so that it does not break.
